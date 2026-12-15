@@ -5,9 +5,9 @@
 [![Планы развития](https://img.shields.io/badge/Планы-Roadmap-yellow.svg?style=flat-square)](ROADMAP.md)
 [![Лицензия проекта](https://img.shields.io/github/license/eaststandart/techlab-journal-attendance?label=Лицензия&style=flat-square&color=teal)](LICENSE)
 
----
-
-# 📅 Система автоматизации Журнала посещений
+<h1 align="center">
+    📅 Система автоматизации Журнала посещений
+</h1>
 
 <p align="center"> 
     <i>An automated gateway (GitOps) for tracking class attendance and publishing reports to GitHub Discussions.</i>
