@@ -5,6 +5,8 @@
 [![Планы развития](https://img.shields.io/badge/Планы-Roadmap-yellow.svg?style=flat-square)](ROADMAP.md)
 [![Лицензия проекта](https://img.shields.io/github/license/eaststandart/techlab-journal-attendance?label=Лицензия&style=flat-square&color=teal)](LICENSE)
 
+---
+
 <h1 align="center">
     📅 Система автоматизации Журнала посещений
 </h1>
