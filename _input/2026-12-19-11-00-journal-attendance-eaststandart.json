@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-19",
+  "day": "суббота",
+  "time": "11:00",
+  "teacher_username": "TechLab",
+  "teacher_login": "eaststandart",
+  "present_permanent": [
+    {
+      "name": "Гризин Алексей"
+    },
+    {
+      "name": "Долматов Артем"
+    },
+    {
+      "name": "Ковток Семён"
+    },
+    {
+      "name": "Никитин Рома"
+    }
+  ],
+  "newbies": [
+    {
+      "name": "Бибик Алексей",
+      "direction": "электронное конструирование",
+      "tag": "#"
+    }
+  ],
+  "probation": []
+}
