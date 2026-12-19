@@ -48,8 +48,6 @@ config:
       direction: "электронное конструирование"
     - name: "Никитин Рома"
       direction: "электронное конструирование"
-    - name: "Подвезько Иван"
-      direction: "столярное дело"
     - name: "Чепурной Евгений"
       direction: "электронное конструирование"
       tag: "#techlab-chepurnoy-evgeniy"
