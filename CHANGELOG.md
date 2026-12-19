@@ -22,5 +22,4 @@ keywords: ["project/management", "documentation"]
 
 👉 [Страница официального релиза этой версии на GitHub](https://github.com/eaststandart/techlab-journal-attendance/releases/tag/v1.0.0)
 
-
 [1.0.0]: https://github.com/eaststandart/techlab-journal-attendance/releases/tag/v1.0.0
