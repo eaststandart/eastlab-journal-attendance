@@ -17,7 +17,7 @@ config:
 #    - 511009121                   # @eaststandart
     - 759585583                   # @ValVodolaz
   tg_public_notify:               # [СПИСОК] СТРУКТУРА ЧАТОВ
-    - channel_id: -1002555901754  # [ЧАТ] @RadiotekhnikaClub
+    - channel_id: -1002555901754 # [ЧАТ] @RadiotekhnikaClub
       chat_id:                    # Флаг 'g' указывает, что это главная ветка (General) чата!
         - 38g                     # Общие вопросы
   wa_personal_id:                 # [СПИСОК] ПОЛУЧАТЕЛИ ПЕРСОНАЛЬНОГО ОТЧЕТА В WHATSAPP
@@ -65,9 +65,6 @@ config:
       direction: "электронное конструирование"
     - name: "Золотов Глеб"
       direction: "электронное конструирование"
-    - name: "Интальева Даша"
-      direction: "электронное конструирование"
-      tag: "#techlab-intalyueva-dasha"
     - name: "Носовский Костя"
       direction: "электронное конструирование"
     - name: "Салоха Влад"
