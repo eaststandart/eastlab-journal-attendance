@@ -101,7 +101,7 @@ def wait_until_output_empty(fine_token):
         check_counter += 1
         elapsed = int(time.time() - start_time)
         print(f"\n[ДИСПЕТЧЕР] Проверка №{check_counter} (Время: {elapsed} сек.)")
-        print("[ДИСПЕТЧЕР] Делаем запрос к API techlab-journal-attendance для проверки удаления файлов.")
+        print("[ДИСПЕТЧЕР] Делаем запрос к API eastlab-journal-attendance для проверки удаления файлов.")
 
         if elapsed >= MAX_OUTPUT_WAIT_SECONDS:
             print("[ДИСПЕТЧЕР] Превышено максимальное время ожидания очистки _output.")
