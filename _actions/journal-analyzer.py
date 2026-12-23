@@ -4,7 +4,7 @@
 @module  journal-analyzer.py
 @about   Модуль проверки комплектности отчетов посещаемости.
 @purpose Группировка JSON-файлов по датам, сверка с YAML-расписанием и перенос готового за день комплекта в _output.
-@author  TechLab
+@author  EastLab
 @version 1.0.0
 """
 
