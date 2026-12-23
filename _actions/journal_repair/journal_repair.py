@@ -4,7 +4,7 @@
 @module  journal_repair.py
 @about   Модуль диспетчера автоматического исправления.
 @purpose Управление последовательным конвейером нормализации текста, контроля отступов YAML и выполнения команд.
-@author  TechLab
+@author  EastLab
 @version 1.0.0
 """
 
