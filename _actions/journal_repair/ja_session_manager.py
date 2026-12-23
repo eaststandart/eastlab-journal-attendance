@@ -4,7 +4,7 @@
 @module  ja_session_manager.py
 @about   Модуль контроля жизненного цикла сессий и статусов.
 @purpose Запрос Unix-времени коммитов Git для защиты от конфликтов и запись текущих состояний в JSON-файлы.
-@author  TechLab
+@author  EastLab
 @version 1.0.0
 """
 
