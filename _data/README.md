@@ -5,7 +5,7 @@
 ### Структура папки
 
 ```text
-[techlab-journal-attendance]
+[eastlab-journal-attendance]
 └── _data/ 
     ├── journal-attendance-[логин GitHub].yml    # YAML-база расписания преподавателя
     └── repair-status-[логин GitHub].json        # JSON-файл обмена статусами команд
