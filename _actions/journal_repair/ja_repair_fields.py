@@ -4,7 +4,7 @@
 @module  ja_repair_fields.py
 @about   Модуль инспекции и чистки текстовых полей учащихся.
 @purpose Очистка имен, тегов и направлений от мусора с автоматическим раскрытием сокращений курсов.
-@author  TechLab
+@author  EastLab
 @version 1.0.0
 """
 
