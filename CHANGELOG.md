@@ -1,5 +1,5 @@
 ---
-repo: techlab-journal-attendance
+repo: eastlab-journal-attendance
 type: changelog
 description: "Все значимые изменения в этом проекте будут фиксироваться в данном файле."
 title: Журнал изменений проекта
@@ -20,6 +20,6 @@ keywords: ["project/management", "documentation"]
 * **Конвейер ремонта расписания:** Подключен главный Python-диспетчер `journal_repair.py` и 8 профильных подмодулей для нормализации текста, контроля отступов, удаления и модификации записей.
 * **Клиентский дистрибутив:** Сформирована и прикреплена к релизу стабильная сборка фронтенда (`journal-frontend-v1.0.0.zip`) для интеграции в репозиторий основного сайта.
 
-👉 [Страница официального релиза этой версии на GitHub](https://github.com/eaststandart/techlab-journal-attendance/releases/tag/v1.0.0)
+👉 [Страница официального релиза этой версии на GitHub](https://github.com/eaststandart/eastlab-journal-attendance/releases/tag/v1.0.0)
 
-[1.0.0]: https://github.com/eaststandart/techlab-journal-attendance/releases/tag/v1.0.0
+[1.0.0]: https://github.com/eaststandart/eastlab-journal-attendance/releases/tag/v1.0.0
