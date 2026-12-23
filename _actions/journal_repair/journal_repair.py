@@ -200,7 +200,7 @@ def main():
             new_time = signal_data.get("modify_time", "").strip()
 
             if target_day and old_time and new_time:
-                # Нормализуем координаты силами ядер TechLab перед вызовом замены
+                # Нормализуем координаты силами ядер EastLab перед вызовом замены
                 sim_day_line, _ = ja_repair_day.repair_day_line(f"{target_day}:\n", filename)
                 clean_day = sim_day_line.replace(":", "").strip()
                 
