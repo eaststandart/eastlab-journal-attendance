@@ -4,7 +4,7 @@
 @module  ja_repair_modify.py
 @about   Модуль модификации структуры расписания.
 @purpose Изоляция границ целевого дня в YAML и замена строки старого времени группы на новое эталонное значение.
-@author  TechLab
+@author  EastLab
 @version 1.0.0
 """
 
