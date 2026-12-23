@@ -182,7 +182,7 @@ def main():
                 target_day = signal_data.get("day", "")
                 target_time = signal_data.get("time", "")
             
-            # Нормализуем координаты прямо перед вызовом удаления силами новых ядер TechLab
+            # Нормализуем координаты прямо перед вызовом удаления силами новых ядер EastLab
             sim_day_line, _ = ja_repair_day.repair_day_line(f"{target_day}:\n", filename)
             clean_day = sim_day_line.replace(":", "").strip()
             clean_time = ja_repair_time.normalize_time_internal(target_time)
