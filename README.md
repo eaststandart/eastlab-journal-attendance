@@ -1,9 +1,9 @@
 [![Журнал работает](https://img.shields.io/badge/Система-работает-success.svg?style=flat-square)](https://eaststandart.github.io/journal-attendance/)
-[![Текущая версия](https://img.shields.io/github/v/release/eaststandart/techlab-journal-attendance.svg?label=Версия&style=flat-square&color=blue)](https://github.com/eaststandart/techlab-journal-attendance/releases/latest)
+[![Текущая версия](https://img.shields.io/github/v/release/eaststandart/eastlab-journal-attendance.svg?label=Версия&style=flat-square&color=blue)](https://github.com/eaststandart/eastlab-journal-attendance/releases/latest)
 [![Дискуссии активны](https://img.shields.io/badge/Дискуссии-активны-red.svg?style=flat-square&logo=github)](https://github.com/eaststandart/eaststandart.github.io/discussions/38?sort=new)
 [![Журнал изменений](https://img.shields.io/badge/История-Changelog-orange.svg?style=flat-square)](CHANGELOG.md)
 [![Планы развития](https://img.shields.io/badge/Планы-Roadmap-yellow.svg?style=flat-square)](ROADMAP.md)
-[![Лицензия проекта](https://img.shields.io/github/license/eaststandart/techlab-journal-attendance?label=Лицензия&style=flat-square&color=teal)](LICENSE)
+[![Лицензия проекта](https://img.shields.io/github/license/eaststandart/eastlab-journal-attendance?label=Лицензия&style=flat-square&color=teal)](LICENSE)
 
 <h1 align="center">
     📅 Система автоматизации Журнала посещений
@@ -17,7 +17,7 @@
 
 ### Зачем создан этот репозиторий
 
-1. **Безопасность и разграничение прав:** Преподаватели имеют доступ на запись только в репозиторий `techlab-journal-attendance` для редактирования своего расписания и отправки отчетов. Доступ к основному репозиторию сайта (`eaststandart.github.io`) для них закрыт.
+1. **Безопасность и разграничение прав:** Преподаватели имеют доступ на запись только в репозиторий `eastlab-journal-attendance` для редактирования своего расписания и отправки отчетов. Доступ к основному репозиторию сайта (`eaststandart.github.io`) для них закрыт.
 2. **Изоляция данных:** Исключена ситуация, когда случайное или ошибочное изменение кода сайта может нарушить работу базы данных расписания.
 
 ### Как это работает (Краткая логика системы)
@@ -31,14 +31,14 @@
 
 ---
 
-## ЧАСТЬ 1: Серверная автоматизация (`techlab-journal-attendance`)
+## ЧАСТЬ 1: Серверная автоматизация (`eastlab-journal-attendance`)
 
 В этой части описаны компоненты Журнала посещений, которые физически находятся в открытом, но могут быть и в приватном, репозитории. Они отвечают за безопасное хранение расписания в формате YAML, прием сырых JSON-отметок, построчную валидацию текста, исправление ошибок синтаксиса и автоматическое разрешение конфликтов при одновременной работе преподавателей.
 
 ### 📂 Структура репозитория
 
 <pre>
-[techlab-journal-attendance]
+[eastlab-journal-attendance]
 ├── 📂 <a href=".github/workflows/">.github/workflows/</a>     # Сценарии запуска автоматизации (GitHub Actions)
 ├── 📂 <a href="_actions/">_actions/</a>              # Скрипты Python и подмодули конвейера ремонта базы
 ├── 📂 <a href="_data/">_data/</a>                 # YAML-база данных расписания и JSON-файлы статусов
@@ -125,6 +125,6 @@
 
 Мы открыты для сотрудничества и приветствуем участие в проекте! Настройка процесса разработки, типовые задачи и алгоритм внесения правок описаны в файле [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Вы можете свободно использовать архитектуру журнала в своих целях и адаптировать её для учебных и образовательных учреждений под своё расписание, сделав форк репозиториев фронтенда [eaststandart.github.io](https://eaststandart.github.io/) и базы данных [techlab-journal-attendance](https://github.com/eaststandart/techlab-journal-attendance).
+Вы можете свободно использовать архитектуру журнала в своих целях и адаптировать её для учебных и образовательных учреждений под своё расписание, сделав форк репозиториев фронтенда [eaststandart.github.io](https://eaststandart.github.io/) и базы данных [eastlab-journal-attendance](https://github.com/eaststandart/eastlab-journal-attendance).
 
 **Сообщество Лаборатории приветствует развитие открытого инженерного образования и будет радо, если наши наработки помогут вашему кружку или клубу!**
