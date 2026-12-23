@@ -4,7 +4,7 @@
 @module  ja_repair_structure.py
 @about   Модуль контроля целостности и геометрии YAML.
 @purpose Построчная проверка строк по белому списку расписания и принудительное выравнивание отступов блоков.
-@author  TechLab
+@author  EastLab
 @version 1.0.0
 """
 
