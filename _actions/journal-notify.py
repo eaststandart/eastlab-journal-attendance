@@ -4,7 +4,7 @@
 @module  journal-notify.py
 @about   Модуль диспетчера буферного шлюза отчетов.
 @purpose Циклическая координация анализатора, отправка коммитов, уведомление основного сайта через GitHub API и ожидание очистки шлюза.
-@author  TechLab
+@author  EastLab
 @version 1.0.0
 """
 
