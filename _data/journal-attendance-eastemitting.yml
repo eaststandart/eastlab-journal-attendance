@@ -33,7 +33,7 @@ config:
       direction: "электронное конструирование"
     - name: "Интальева Даша"
       direction: "электронное конструирование"
-      tag: "#techlab-intalyueva-dasha"
+      tag: "#eastlab-intalyueva-dasha"
     - name: "Салоха Влад"
       direction: "электронное конструирование"
   "15:00":
