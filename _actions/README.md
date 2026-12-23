@@ -5,7 +5,7 @@
 ### Структура папки
 
 ```text
-[techlab-journal-attendance]
+[eastlab-journal-attendance]
 └── _actions/
     ├── journal-analyzer.py          # Проверка комплектности отчетов
     ├── journal-notify.py            # Диспетчер буферного шлюза
