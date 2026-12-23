@@ -1,5 +1,5 @@
 ---
-repo: techlab-journal-attendance
+repo: eastlab-journal-attendance
 type: roadmap
 description: "В этом документе описаны стратегические планы развития системы автоматизации «Журнал посещений»."
 title: Дорожная карта проекта
