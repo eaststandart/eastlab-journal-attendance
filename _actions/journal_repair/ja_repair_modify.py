@@ -20,7 +20,7 @@ def modify_time_in_yaml(file_path, target_day, old_time, new_time):
         with open(file_path, "r", encoding="utf-8") as f:
             lines = f.readlines()
 
-        # СПИСОК ВСЕХ ВАЛИДНЫХ ДНЕЙ НЕДЕЛИ TECHLAB ДЛЯ СНАЙПЕРСКОЙ СВЕРКИ ГРАНИЦ
+        # СПИСОК ВСЕХ ВАЛИДНЫХ ДНЕЙ НЕДЕЛИ EASTLAB ДЛЯ СНАЙПЕРСКОЙ СВЕРКИ ГРАНИЦ
         valid_days = {"понедельник:", "вторник:", "среда:", "четверг:", "пятница:", "суббота:", "воскресенье:"}
         
         day_start_idx = None
