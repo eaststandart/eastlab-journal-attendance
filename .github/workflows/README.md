@@ -6,7 +6,7 @@
 
 
 ```text
-[techlab-journal-attendance]
+[eastlab-journal-attendance]
 └── .github/ 
     └── workflows/ 
         ├── journal-notify.yml        # Модуль автоматизации отправки отчетов              
