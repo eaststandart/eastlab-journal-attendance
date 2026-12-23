@@ -4,7 +4,7 @@
 @module  ja_repair_space.py
 @about   Модуль удаления лишних пробелов.
 @purpose Полное удаление пробелов в системных тегах и схлопывание множественных пробелов в текстовых полей значений YAML.
-@author  TechLab
+@author  EastLab
 @version 1.0.0
 """
 
