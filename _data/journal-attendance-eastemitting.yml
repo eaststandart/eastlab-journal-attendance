@@ -16,9 +16,9 @@ config:
   tg_personal_id:                 # [СПИСОК] ПОЛУЧАТЕЛИ ПЕРСОНАЛЬНОГО ОТЧЕТА В TELEGRAM
     - 511009121                   # @eaststandart
   tg_public_notify:               # [СПИСОК] СТРУКТУРА ЧАТОВ
-    - channel_id: -1002555901754  # [ЧАТ] @RadiotekhnikaClub
-#      chat_id:                    # Флаг 'g' указывает, что это главная ветка (General) чата!
-#        - 38g                     # Общие вопросы
+    - channel_id: -1006065280837  # [ЧАТ] @EastLabGroup
+      chat_id:                    # Флаг 'g' указывает, что это главная ветка (General) чата!
+        - 15                      # Учащимся и родителям
   wa_personal_id:                 # [СПИСОК] ПОЛУЧАТЕЛИ ПЕРСОНАЛЬНОГО ОТЧЕТА В WHATSAPP
     - 79147207794                 # @eaststandart
 
