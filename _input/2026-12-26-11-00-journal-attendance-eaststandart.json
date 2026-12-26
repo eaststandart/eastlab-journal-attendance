@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "day": "суббота",
+  "time": "11:00",
+  "teacher_username": "EastLab",
+  "teacher_login": "eaststandart",
+  "present_permanent": [
+    {
+      "name": "Гризин Алексей"
+    },
+    {
+      "name": "Долматов Артем"
+    },
+    {
+      "name": "Ковток Семён"
+    },
+    {
+      "name": "Марченко Георгий"
+    },
+    {
+      "name": "Никитин Рома"
+    }
+  ],
+  "newbies": [],
+  "probation": []
+}
