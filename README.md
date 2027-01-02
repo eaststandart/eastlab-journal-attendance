@@ -6,7 +6,7 @@
 [![Лицензия проекта](https://img.shields.io/github/license/eaststandart/eastlab-journal-attendance?label=Лицензия&style=flat-square&color=teal)](LICENSE)
 
 <h1 align="center">
-    📅 Журнала посещений
+    📅 Журнал посещений
 </h1>
 
 <p align="center"> 
