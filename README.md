@@ -10,7 +10,7 @@
 </h1>
 
 <p align="center"> 
-    <i>An automated gateway (GitOps) for tracking class attendance and publishing reports to GitHub Discussions.</i>
+    <i>An automated gateway (GitOps) for tracking class attendance and publishing reports to GitHub Discussions. Система автоматизации учёта посещаемости учащихся и публикации отчётов в GitHub Discussions.</i>
 </p>
 
 Этот репозиторий выполняет роль изолированной базы данных и сервера автоматической обработки данных для Журнала посещений регулярных занятий в детско-юношеском инженерном клубе во Владивостоке. Проект развернут на платформе [Творческой лаборатории познавательного развития](https://eaststandart.github.io/).
